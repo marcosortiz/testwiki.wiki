@@ -1,5 +1,3 @@
-# Lab 1 - Enabling Greengrass device to publish telemetry to AWS IoT Core
-
 ![Moxa demo unit](./imgs/lab1/moxa.jpg)
 
 ## Device Preparation
@@ -149,6 +147,3 @@ You should now see messages displayed every 15 seconds, coming from your device.
 ````
 
 ![Logging in](./imgs/lab1/sensor-telemetry.gif)
-
----
-[<- Prerequisites](0-prereqs.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Lab 2 - Using The Web Application](2-webapp.md)

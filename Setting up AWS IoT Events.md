@@ -1,5 +1,3 @@
-# Lab 4 - Setting up AWS IoT Events
-
 AWS IoT Events is a fully managed service that makes it easy to detect and respond to events from IoT sensors and applications. Before IoT Events, you had to build custom applications to collect data, apply decision logic to detect an event, and then trigger another application to react to the event. 
 
 ## Architecure
@@ -198,7 +196,3 @@ The videos bellow will give you an idea on how to use the web application to mon
 
    ![](./imgs/lab4/fig13.gif)
 </details>
-
-
----
-[<- Lab 3 - AWS IoT Core Data Flow](3-iot-core-data-flow.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Appendix](../appendix/appendix.md)

@@ -1,4 +1,3 @@
-# Prerequisites
 Before you start the hands-on activities, please make sure you have all the required access listed bellow.
 
 ## 1) Provide us your e-mail addres
@@ -30,11 +29,3 @@ Access the AWS console at [https://iot-water-tank-workshop.signin.aws.amazon.com
 ![Logging in](./imgs/prereqs/login.gif)
 
 You will be asked to change your password. On the **Old password** field, type your temp password: **OIG301**. On the **New password** field, type your new password. On the **Retype new password** field, retype your new password. Click **Confirm password change**.
-
----
-[<- Index](./Home.md#Instructions)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Lab 1 - Connecting to AWS IoT Core](1-connecting-wt-iot-core.md)
-
-
-
-
-

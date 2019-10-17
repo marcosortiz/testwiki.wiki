@@ -1,5 +1,3 @@
-# IoT Water Tank Workshop
-
 Monitoring remote oilfield assets has always been challenging given traditional SCADA (Supervisory Control & Data Acquisition) and network limitations. With accurate real time data, oil & gas operators can reduce operating expenses, minimize downtime, and improve safety. 
 
 In this builder session, you will learn how to setup an edge hardware and software solution to monitor a water tank level. We will use the following AWS services: AWS IoT Greengrass, AWS IoT Core, AWS IoT Events, Amazon CloudWatch, Amazon DynamoDB and Amazon SNS.
@@ -38,10 +36,3 @@ The animation bellow will give you an idea of what the user experience is like o
 ## Instructions
 
 Make sure you follow the instructions on the **Prerequisites** section, before you start the labs.
-
-- [Prerequisites](./0-prereqs.md)
-- [Lab 1 - Connecting to AWS IoT Core](./1-connecting-wt-iot-core.md)
-- [Lab 2 - Using The Web Application](./2-webapp.md)
-- [Lab 3 - AWS IoT Core Data Flow](./3-iot-core-data-flow.md)
-- [Lab 4 - Setting up AWS IoT Events](./4-iot-events.md)
-- [Appendix](./appendix.md)

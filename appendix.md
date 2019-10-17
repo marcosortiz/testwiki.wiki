@@ -1,5 +1,3 @@
-# Appendix
-
 In this appendix, we will provide you with extra information that might be useful if you are not yet familliar with some of the AWS servicces and technologies being used in this workshop.
 
 To make it easier to understand where most of those services fits in the overall architecture of this workshop, we are re-introducing the diagram below.
@@ -160,6 +158,3 @@ We use Amazon CloudFront to [speed up the delivery of our web application](https
     
 We use the MQTT protocol for all communications between our water tanks and AWS IoT Core. We also use [MQTT over websockets](https://docs.aws.amazon.com/iot/latest/developerguide/mqtt-ws.html) in the communication beween our web application and AWS IoT Core.
 </details>
-
----
-[Index](./Home.md#Instructions)

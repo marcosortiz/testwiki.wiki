@@ -1,4 +1,3 @@
-# Lab 3 - AWS IoT Core Data Flow
 On this lab, we want to focus on how we are processing the telemetry data being published by the water tanks to AWS IoT Core. 
 
 > **Note**: For documentation purpose, we will assume we are monitoring **Tank1**. If you are using another tank, please replace any occurances of **Tank1** by your tank name. 
@@ -127,6 +126,3 @@ Bellow you can see a sample payload that you will see on those MQTT topics:
 ```
 >Note: The recorded_at and tankLevel fields match exactly the ones on the last datapoint that arrives at **tanks/Tank1/telemetry**.
 </details>
-
----
-[<- Lab 2 - Using The Web Application](2-webapp.md)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[-> Lab 4 - Setting up AWS IoT Events](4-iot-events.md)
